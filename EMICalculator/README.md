@@ -39,7 +39,7 @@ Follow these steps to run or build the project locally:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/ravijoshi276/temp/tree/f73df2f01d56d28b07c77a27de617445bf430917/EMICalculator
+   git clone https://github.com/ravijoshi276/temp.git
    ```
 
 2. **Navigate to the project folder:**

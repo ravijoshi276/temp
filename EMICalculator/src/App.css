@@ -5,12 +5,14 @@
 }
 body {
   font-family: "Onest", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  min-height: 100vh;
+
 }
 .formwrapper{
-  margin: 50% auto;
+  margin: auto;
+  margin-top: 5%;
   min-width: 200px;
   width: 50vw;
-  height: auto;
   border: 2 solid gray;
   box-shadow: 2px 3px 5px 2px gray;
   border-radius: 12.5px;
